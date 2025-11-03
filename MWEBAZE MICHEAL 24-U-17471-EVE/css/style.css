@@ -1,0 +1,140 @@
+/* Simple, readable responsive CSS for Building Bridges Project */
+:root{
+  --accent:#2b7a78;
+  --accent-2:#88d8c0;
+  --bg:#f7f7f7;
+  --muted:#666;
+  --maxw:1000px;
+  --radius:8px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:#111;
+  line-height:1.45;
+  -webkit-font-smoothing:antialiased;
+}
+.container{
+  max-width:var(--maxw);
+  margin:0 auto;
+  padding:24px;
+}
+.header{
+  background-color: burlywood;
+  padding:12px 0;
+  box-shadow:0 1px 4px rgba(0,0,0,0.06);
+}
+.header .inner{
+  display:flex;
+  align-items:center;
+  gap:16px;
+  justify-content:space-between;
+}
+.logo{display:flex;
+  align-items:center;
+  gap:10px
+}
+.logo img{height:56px;
+   width:auto;
+   border-radius:6px
+  }
+nav ul{list-style:none;
+  margin:0;
+  padding:0;
+  display:flex;
+  gap:12px;
+  align-items:center
+}
+nav a{color:var(--accent);
+  text-decoration:none;
+  font-weight:600;
+  padding:8px 10px;
+  border-radius:6px
+}
+nav a:hover{background:var(--accent-2);
+}
+
+.hero{
+  background:linear-gradient(180deg, rgba(43,122,120,0.08), transparent);
+  border-radius:10px;
+  padding:28px;
+  margin-top:18px;
+  display:grid;
+  grid-template-columns:1fr 320px;
+  gap:20px;
+  align-items:center;
+}
+.hero h1{margin:0 0 8px;
+  font-size:28px;
+  color:var(--accent)
+}
+.hero p{margin:0;
+  color:var(--muted)
+}
+.btn{
+  display:inline-block;
+  background:var(--accent);
+  color:white;
+  padding:10px 14px;
+  text-decoration:none;
+  border-radius:6px;
+  margin-top:12px;
+}
+.cards{display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr))
+  ;gap:16px;margin-top:18px
+}
+.card{background:white;
+  padding:16px;
+  border-radius:8px;
+  box-shadow:0 1px 6px rgba(0,0,0,0.04)
+}
+.card h3{margin-top:0;
+  color:var(--accent)}
+.gallery{display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:8px;margin-top:12px}
+.gallery img{width:100%;
+  height:120px;
+  object-fit:cover;
+  border-radius:6px
+}
+
+footer{
+  margin-top:28px;
+  padding:18px 0;
+  text-align:center;
+  color:black;
+  font-size:14px;
+background-color: burlywood;
+ }
+.contact-form{background:white;
+  padding:16px;
+  border-radius:8px;
+  box-shadow:0 1px 6px rgba(0,0,0,0.04)}
+.form-row{display:flex;
+  gap:8px;
+  flex-wrap:wrap
+}
+input[type="text"],input[type="email"],textarea{
+  width:100%;
+  padding:10px;border:1px solid #ddd;border-radius:6px;margin-top:8px;font-size:14px;
+}
+textarea{
+  min-height:120px;
+  resize:vertical
+}
+@media(max-width:760px){
+  .hero{grid-template-columns:1fr}
+  .logo img{height: 70px;}
+  .header{font-size: 18px;
+  padding: 14px;}
+}
+.text-image{
+  padding:18px;
+  text-align: center;}
+  
+
+
